@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fluxium - Market Making & Liquidity Solutions</title>
+    <link rel="stylesheet" href="css/main.css?v=28">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <canvas id="world-canvas"></canvas>
+
+    <nav class="navbar">
+        <a href="#" class="logo" style="text-decoration: none; display: flex; align-items: center;">
+            <img src="logo_processed.png" alt="Fluxium Logo" style="height: 64px; object-fit: contain; transform: scale(1.6); transform-origin: left center;">
+        </a>
+                <div style="display: flex; align-items: center; gap: 30px;">
+            <ul class="nav-links">
+                <li><a href="#about" data-i18n="nav-about">About</a></li>
+                <li><a href="#services" data-i18n="nav-services">Services</a></li>
+                <li><a href="#criteria" data-i18n="nav-criteria">Criteria</a></li>
+                <li><a href="#contact" data-i18n="nav-contact">Contact</a></li>
+            </ul>
+            <div id="langToggle" style="cursor:pointer; padding: 6px 14px; border: 1px solid rgba(249, 217, 118, 0.3); border-radius: 20px; color: #f9d976; font-size: 13px; font-weight: 500; display:flex; gap:6px; align-items:center; transition: all 0.3s; user-select: none; background: rgba(0,0,0,0.3);" onclick="toggleLanguage()">
+                <span id="lang-en-btn" style="color:#fff; font-weight:700;">EN</span> 
+                <span style="opacity:0.3; margin:0 2px;">|</span> 
+                <span id="lang-zh-btn" style="color:rgba(255,255,255,0.5);">中</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="hero" style="display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding-top: 180px; gap: 20px;">
+        <div style="display: flex; flex-direction: column; gap: 10px;">
+            <span class="title-main" style="line-height: 1.1;" data-i18n="hero-title">Fluxium</span>
+            <span class="title-sub highlight-gold" style="font-size: 36px; line-height: 1.2;">Market Making & Liquidity Solutions</span>
+        </div>
+        <p style="color: #94a3b8; font-size: 20px; max-width: 800px; margin: 0; line-height: 1.6; padding: 0 20px;">
+            <span data-i18n="hero-desc">We provide institutional-grade liquidity for digital asset markets through quantitative trading and advanced market infrastructure.</span>
+        </p>
+        <a href="#contact" class="cta-button" style="margin-top: 25px; padding: 16px 45px; background: linear-gradient(135deg, #f9d976 0%, #e9b646 100%); color: #000; text-decoration: none; font-weight: 700; font-size: 18px; border-radius: 8px; transition: transform 0.2s, box-shadow 0.2s;">
+            <span data-i18n="hero-btn">Partner With Us</span>
+        </a>
+    </main>
+
+    <section id="about" class="content-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about-title">Why Fluxium</h2>
+            <div class="section-subtitle" data-i18n="about-sub">Professional Market Making Infrastructure</div>
+            <div style="max-width: 800px; margin: 0 auto; text-align: center; color: #94a3b8; font-size: 18px; line-height: 1.8;">
+                <p style="margin-bottom: 20px;"><span data-i18n="about-p1">Fluxium Capital operates from the Cayman Islands with strategic partnerships across Singapore and Asia-Pacific. Our team is composed of seasoned professionals from top-tier A-share securities firms, public fund managers, and global hedge funds.</span></p>
+                <p><span data-i18n="about-p2">We specialize in delivering execution-oriented liquidity solutions through proprietary capital and battle-tested quantitative trading infrastructure.</span></p>
+            </div>
+            
+            <div class="about-stats">
+              <div class="stat-box">
+                <div class="stat-number">Tier-1</div>
+                <div class="stat-label" data-i18n="stat-lbl-1">Market Participants</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label" data-i18n="stat-lbl-2">Trading Operations</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-number">$100M+</div>
+                <div class="stat-label" data-i18n="stat-lbl-3">Daily Liquidity</div>
+              </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="content-section dark-bg">
+        <div class="container">
+            <h2 class="section-title" data-i18n="srv-title">Core Services</h2>
+            <div class="section-subtitle" data-i18n="srv-sub">Your All-In-One Market Making Engine</div>
+            
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-icon">
+                        <svg class="service-icon-svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="url(#grad-arb)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 5px;">
+                            <defs><linearGradient id="grad-arb" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f9d976"/><stop offset="100%" stop-color="#e9b646"/></linearGradient></defs>
+                            <circle cx="12" cy="12" r="9" stroke-dasharray="12 8" class="anim-spin-slow" stroke-width="1.2" stroke-opacity="0.4"/>
+                            <path d="M7 10 L12 5 L17 10" stroke-width="2.5" class="anim-float-up"/>
+                            <path d="M7 14 L12 19 L17 14" stroke-width="2.5" class="anim-float-down"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Spot & Derivatives Arbitrage</h3>
+                    <p class="card-text"><span data-i18n="srv-card1-p">Optimize market structure and promote healthy price discovery across exchange protocols.</span></p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <svg class="service-icon-svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="url(#grad-hf)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 5px;">
+                            <defs><linearGradient id="grad-hf" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f9d976"/><stop offset="100%" stop-color="#e9b646"/></linearGradient></defs>
+                            <rect x="4" y="14" width="4" height="6" class="anim-bar-1" fill="url(#grad-hf)" fill-opacity="0.2"/>
+                            <rect x="10" y="6" width="4" height="14" class="anim-bar-2" fill="url(#grad-hf)" fill-opacity="0.2"/>
+                            <rect x="16" y="10" width="4" height="10" class="anim-bar-3" fill="url(#grad-hf)" fill-opacity="0.2"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title" data-i18n="srv-card2-t">High-Frequency Two-Sided Quoting</h3>
+                    <p class="card-text"><span data-i18n="srv-card2-p">Build resilient liquidity walls capable of absorbing large orders and market shocks.</span></p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <svg class="service-icon-svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="url(#grad-vol)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 5px;">
+                            <defs><linearGradient id="grad-vol" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f9d976"/><stop offset="100%" stop-color="#e9b646"/></linearGradient></defs>
+                            <polyline points="3 12 7 12 11 4 15 20 19 12 23 12" class="anim-pulse-line" stroke-width="2.5"/>
+                            <circle cx="11" cy="4" r="1.5" fill="url(#grad-vol)" class="anim-fade" stroke="none"/>
+                            <circle cx="15" cy="20" r="1.5" fill="url(#grad-vol)" class="anim-fade" stroke="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Perpetual Futures & Volatility Trading</h3>
+                    <p class="card-text"><span data-i18n="srv-card3-p">Maintain healthy funding rate environments while capturing structured volatility premium.</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="criteria" class="content-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="crit-title">Partnership Criteria</h2>
+            <div class="section-subtitle" data-i18n="crit-sub">What We Look For</div>
+            
+            <div class="criteria-content" style="max-width: 900px; margin: 0 auto;">
+                <div class="criteria-item">
+                    <div class="criteria-number">01</div>
+                    <div class="criteria-text">
+                        <div class="criteria-label" data-i18n="crit-lbl-1">Exchange Perpetual/Futures</div>
+                        <p data-i18n="crit-p-1">Binance spot and perpetual/futures resources.</p>
+                    </div>
+                </div>
+                <div class="criteria-item">
+                    <div class="criteria-number">02</div>
+                    <div class="criteria-text">
+                        <div class="criteria-label" data-i18n="crit-lbl-2">Market Making</div>
+                        <p data-i18n="crit-p-2">Projects needing professional liquidity support.</p>
+                    </div>
+                </div>
+                <div class="criteria-item">
+                    <div class="criteria-number">03</div>
+                    <div class="criteria-text">
+                        <div class="criteria-label" data-i18n="crit-lbl-3">Listing Preparation</div>
+                        <p data-i18n="crit-p-3">Projects preparing for exchange listing.</p>
+                    </div>
+                </div>
+                <div class="criteria-item">
+                    <div class="criteria-number">04</div>
+                    <div class="criteria-text">
+                        <div class="criteria-label">Capital & Track Record</div>
+                        <p data-i18n="crit-lbl-4">$10M – $30M USDT per project from our Singapore partner.<br>Experienced in active market operations on Binance (case studies available under NDA).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="content-section dark-bg">
+        <div class="container text-center">
+            <h2 class="section-title" data-i18n="cnt-title">Get In Touch</h2>
+            <div class="section-subtitle" style="margin-bottom: 40px;"><span data-i18n="cnt-sub">We invite qualified project leaders to Singapore for confidential consultation.</span></div>
+            
+            <div class="form-container">
+                <form class="contact-form" id="contact-form" onsubmit="event.preventDefault(); alert('Application submitted successfully!');">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label data-i18n="frm-l1">Project Name & Website *</label>
+                            <input type="text" name="project_name" required>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="frm-l2">Contact Email *</label>
+                            <input type="email" name="contact_email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label data-i18n="frm-l3">Project Brief / Deck Link *</label>
+                        <input type="text" name="project_brief" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label data-i18n="frm-l4">Listing Status & Timeline *</label>
+                            <input type="text" name="listing_status" data-i18n="frm-p4" placeholder="Spot/Perpetual details" required>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="frm-l5">Current Token Market Cap & Holding Distribution *</label>
+                            <input type="text" name="token_structure" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                            <label data-i18n="frm-l6">Desired Cooperation Mode *</label>
+                            <textarea name="target_markets" rows="4" required></textarea>
+                        </div>
+                    
+                    <button type="submit" class="submit-btn" style="width: 100%; padding: 18px; background: linear-gradient(135deg, #f9d976 0%, #e9b646 100%); border: none; border-radius: 8px; color: #020408; font-size: 18px; font-weight: 700; cursor: pointer; transition: transform 0.2s, box-shadow 0.2s; margin-top: 10px;"><span data-i18n="frm-btn">Submit Application</span></button>
+                    <p class="form-note" style="text-align: center; color: #64748b; font-size: 14px; margin-top: 15px;"><span data-i18n="frm-note">We'll respond within 24-48 business hours.</span></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content" style="display: flex; justify-content: space-around; max-width: 1000px; margin: 0 auto 40px; flex-wrap: wrap; gap: 40px; text-align: center;">
+            <div class="footer-col" style="flex: 1; min-width: 250px;">
+                <h4 style="color: #fff; font-size: 18px; margin-bottom: 15px; font-weight: 600;">Fluxium Capital</h4>
+                <p style="color: #64748b; margin: 5px 0; font-size: 15px;"><span data-i18n="ft-1">Registered in Cayman Islands</span></p>
+                <p style="color: #64748b; margin: 5px 0; font-size: 15px;"><span data-i18n="ft-2"><strong>Regional Base:</strong> Singapore</span></p>
+            </div>
+            <div class="footer-col" style="flex: 1; min-width: 250px;">
+                <h4 style="color: #fff; font-size: 18px; margin-bottom: 15px; font-weight: 600;" data-i18n="ft-3">Contact</h4>
+                <p><a href="mailto:fluxium365@gmail.com" style="color: #64748b; text-decoration: none; font-size: 15px;">fluxium365@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Fluxium Capital. All rights reserved.</p>
+            <p style="margin-top: 5px; color: #334155; font-size: 12px;"><span data-i18n="ft-4">Disclaimer: This website is for informational purposes only. Nothing herein constitutes an offer to sell or buy any product or service.</span></p>
+        </div>
+    </footer>
+
+    <!-- App Scripts -->
+    <script src="js/main.js?v=28"></script>
+    <script src="js/i18n.js"></script>
+</body>
+</html>
